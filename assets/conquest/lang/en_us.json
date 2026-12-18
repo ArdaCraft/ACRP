@@ -5635,5 +5635,28 @@
   "block.conquest.red_6_way_flange": "Gray Canvas Middle Slab",
   "block.conquest.old_red_6_way_flange": "Burlap Middle Slab",
   "block.conquest.hawthorn_bush": "Hawthorn Leaves",
-  "block.conquest.hawthorn_ground_bush": "Hawthorn Ground Leaves"
+  "block.conquest.hawthorn_ground_bush": "Hawthorn Ground Leaves",
+
+  "block.conquest.limestone_fanpattern_setts": "Mossy Coarse Chalky Soil",
+  "block.conquest.limestone_fanpattern_setts_corner_slab": "Mossy Coarse Chalky Soil Corner Slab",
+  "block.conquest.limestone_fanpattern_setts_eighth_slab": "Mossy Coarse Chalky Soil Eighth Slab",
+  "block.conquest.limestone_fanpattern_setts_quarter_slab": "Mossy Coarse Chalky Soil Quarter Slab",
+  "block.conquest.limestone_fanpattern_setts_slab": "Mossy Coarse Chalky Soil Slab",
+  "block.conquest.limestone_fanpattern_setts_sphere": "Mossy Coarse Chalky Soil Sphere",
+  "block.conquest.limestone_fanpattern_setts_stairs": "Mossy Coarse Chalky Soil Stairs",
+  "block.conquest.limestone_fanpattern_setts_vertical_corner": "Mossy Coarse Chalky Soil Vertical Corner",
+  "block.conquest.limestone_fanpattern_setts_vertical_corner_slab": "Mossy Coarse Chalky Soil Vertical Corner Slab",
+  "block.conquest.limestone_fanpattern_setts_vertical_quarter": "Mossy Coarse Chalky Soil Vertical Quarter",
+  "block.conquest.limestone_fanpattern_setts_vertical_slab": "Mossy Coarse Chalky Soil Vertical Slab",
+
+  "block.conquest.mixed_fanpattern_setts": "Overgrown Coarse Chalky Soil",
+  "block.conquest.mixed_fanpattern_setts_corner_slab": "Overgrown Coarse Chalky Soil Corner Slab",
+  "block.conquest.mixed_fanpattern_setts_eighth_slab": "Overgrown Coarse Chalky Soil Eighth Slab",
+  "block.conquest.mixed_fanpattern_setts_quarter_slab": "Overgrown Coarse Chalky Soil Quarter Slab",
+  "block.conquest.mixed_fanpattern_setts_slab": "Overgrown Coarse Chalky Soil Slab",
+  "block.conquest.mixed_fanpattern_setts_stairs": "Overgrown Coarse Chalky Soil Stairs",
+  "block.conquest.mixed_fanpattern_setts_vertical_corner": "Overgrown Coarse Chalky Soil Vertical Corner",
+  "block.conquest.mixed_fanpattern_setts_vertical_corner_slab": "Overgrown Coarse Chalky Soil Vertical Corner Slab",
+  "block.conquest.mixed_fanpattern_setts_vertical_quarter": "Overgrown Coarse Chalky Soil Vertical Quarter",
+  "block.conquest.mixed_fanpattern_setts_vertical_slab": "Overgrown Coarse Chalky Soil Vertical Slab"
 }

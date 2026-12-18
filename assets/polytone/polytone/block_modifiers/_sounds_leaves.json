@@ -96,7 +96,17 @@
     "conquest:broom_bush",
     "conquest:hawthorn_bush",
     "conquest:lingonberry_bush",
-    "conquest:raspberry_bush"
+    "conquest:raspberry_bush",
+    "conquest:mixed_fanpattern_setts",
+    "conquest:mixed_fanpattern_setts_slab",
+    "conquest:mixed_fanpattern_setts_corner_slab",
+    "conquest:mixed_fanpattern_setts_eighth_slab",
+    "conquest:mixed_fanpattern_setts_quarter_slab",
+    "conquest:mixed_fanpattern_setts_stairs",
+    "conquest:mixed_fanpattern_setts_vertical_corner",
+    "conquest:mixed_fanpattern_setts_vertical_corner_slab",
+    "conquest:mixed_fanpattern_setts_vertical_quarter",
+    "conquest:mixed_fanpattern_setts_vertical_slab"
   ],
   "sound_type": "cherry_leaves"
 }
