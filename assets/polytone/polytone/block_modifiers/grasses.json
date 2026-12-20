@@ -444,7 +444,27 @@
         "conquest:heavily_overgrown_dark_brown_mortar_cobble_vertical_corner_slab",
         "conquest:heavily_overgrown_dark_brown_mortar_cobble_vertical_quarter",
         "conquest:heavily_overgrown_dark_brown_mortar_cobble_vertical_slab",
-        "conquest:heavily_overgrown_dark_brown_mortar_cobble_wall"
+        "conquest:heavily_overgrown_dark_brown_mortar_cobble_wall",
+        "conquest:limestone_fanpattern_setts",
+        "conquest:limestone_fanpattern_setts_slab",
+        "conquest:limestone_fanpattern_setts_corner_slab",
+        "conquest:limestone_fanpattern_setts_eighth_slab",
+        "conquest:limestone_fanpattern_setts_quarter_slab",
+        "conquest:limestone_fanpattern_setts_stairs",
+        "conquest:limestone_fanpattern_setts_vertical_corner",
+        "conquest:limestone_fanpattern_setts_vertical_corner_slab",
+        "conquest:limestone_fanpattern_setts_vertical_quarter",
+        "conquest:limestone_fanpattern_setts_vertical_slab",
+        "conquest:mixed_fanpattern_setts",
+        "conquest:mixed_fanpattern_setts_slab",
+        "conquest:mixed_fanpattern_setts_corner_slab",
+        "conquest:mixed_fanpattern_setts_eighth_slab",
+        "conquest:mixed_fanpattern_setts_quarter_slab",
+        "conquest:mixed_fanpattern_setts_stairs",
+        "conquest:mixed_fanpattern_setts_vertical_corner",
+        "conquest:mixed_fanpattern_setts_vertical_corner_slab",
+        "conquest:mixed_fanpattern_setts_vertical_quarter",
+        "conquest:mixed_fanpattern_setts_vertical_slab"
     ],
     "colormap": "polytone:grasses"
 }
